@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Gel Electrophoresis</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+<body>
+
+  <div class="main-layout">
+
+    <!-- LEFT SIDE -->
+    <div class="control-panel">
+      <h1>Gel Electrophoresis Lab</h1>
+      <p>How many copies of your DNA did you make? (enter with no commas, just numbers)</p>
+
+      <input type="text" id="codeInput" placeholder="Enter lab code...">
+      <button id="runBtn">Activate</button>
+      <p id="message"></p>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="lab-container" id="gelSection">
+
+      <!-- Crime Scene -->
+      <div>
+        <div class="lane-label">Crime Scene</div>
+        <div class="gel">
+          <div class="band cs1"></div>
+          <div class="band cs2"></div>
+          <div class="band cs3"></div>
+          <div class="band cs4"></div>
+          <div class="band cs5"></div>
+          <div class="band cs6"></div>
+        </div>
+      </div>
+
+      <!-- YOUR DNA -->
+      <div>
+        <div class="lane-label">Your DNA</div>
+        <div class="gel">
+          <div class="band a1"></div>
+          <div class="band a2"></div>
+          <div class="band a3"></div>
+          <div class="band a4"></div>
+          <div class="band a5"></div>
+          <div class="band a6"></div>
+        </div>
+      </div>
+
+      <!-- Suspect A -->
+      <div>
+        <div class="lane-label">Suspect A</div>
+        <div class="gel">
+          <div class="band b1"></div>
+          <div class="band b2"></div>
+          <div class="band b3"></div>
+          <div class="band b4"></div>
+          <div class="band b5"></div>
+          <div class="band b6"></div>
+        </div>
+      </div>
+
+      <!-- Suspect B -->
+      <div>
+        <div class="lane-label">Suspect B</div>
+        <div class="gel">
+          <div class="band c1"></div>
+          <div class="band c2"></div>
+          <div class="band c3"></div>
+          <div class="band c4"></div>
+          <div class="band c5"></div>
+          <div class="band c6"></div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

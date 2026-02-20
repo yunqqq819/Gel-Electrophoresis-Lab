@@ -1,0 +1,122 @@
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background: #1e272e;
+  color: #e0f7fa;
+  text-align: center;
+  padding: 20px;
+}
+
+.lab-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.gel {
+  background: #eef2f5;
+  border: 1px solid #bdc3c7;
+  width: 120px;
+  height: 450px;
+  position: relative;
+  border-radius: 4px;
+}
+
+.lane-label {
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #34495e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.band {
+  position: absolute;
+  left: 10%;
+  width: 80%;
+  height: 4px;
+  background: #3498db;
+  border-radius: 1px;
+  opacity: 0;
+  transform: translateY(0);
+}
+
+/* Crime Scene */
+.cs1 { top: 50px; }
+.cs2 { top: 110px; }
+.cs3 { top: 180px; }
+.cs4 { top: 240px; }
+.cs5 { top: 310px; }
+.cs6 { top: 380px; }
+
+/* Your DNA */
+.a1 { top: 50px; }  
+.a2 { top: 145px; }
+.a3 { top: 180px; } 
+.a4 { top: 280px; } 
+.a5 { top: 300px; } 
+.a6 { top: 410px; } 
+
+/* Suspect A */
+.b1 { top: 70px; }
+.b2 { top: 140px; }
+.b3 { top: 200px; }
+.b4 { top: 270px; }
+.b5 { top: 330px; }
+.b6 { top: 410px; }
+
+/* Suspect B (MATCH) */
+.c1 { top: 50px; }
+.c2 { top: 110px; }
+.c3 { top: 180px; }
+.c4 { top: 240px; }
+.c5 { top: 310px; }
+.c6 { top: 380px; }
+
+#codeInput {
+  padding: 12px;
+  border-radius: 4px;
+  border: 1px solid #bdc3c7;
+  background: white;
+  color: #2c3e50;
+  margin-right: 10px;
+  width: 200px;
+  font-family: monospace;
+}
+
+#runBtn {
+  padding: 12px 24px;
+  border-radius: 4px;
+  border: none;
+  background: #2980b9;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#runBtn:hover {
+  background: #3498db;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.main-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.control-panel {
+  max-width: 300px;
+  text-align: left;
+}
